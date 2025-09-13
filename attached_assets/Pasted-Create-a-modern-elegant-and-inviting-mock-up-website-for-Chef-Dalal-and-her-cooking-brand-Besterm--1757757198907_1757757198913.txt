@@ -1,0 +1,97 @@
+Create a modern, elegant, and inviting mock-up website for Chef Dalal and her cooking brand Besterm Kitchen. The site should showcase her cooking classes, recipes, and allow users to book classes easily.
+
+Design Guidelines:
+
+Theme: warm food-inspired colors (creamy whites, earthy browns, soft greens, warm oranges).
+
+Logo: Besterm Kitchen with a chef’s hat or spoon integrated into the text.
+
+Style: clean, modern, welcoming, with a mix of large food images and clean text.
+
+Motion: hover effects on recipes, smooth transitions for CTAs, subtle animations for section reveals.
+
+Sections:
+
+1. Hero Section
+
+Large banner image: Chef Dalal plating a dish.
+
+Headline: “Cook, Learn, and Taste with Besterm Kitchen”
+
+Subtext: Join Chef Dalal’s cooking classes and discover recipes that bring joy to every table.
+
+CTA Buttons:
+
+🍴 Book a Class Today
+
+📖 Explore Recipes
+
+2. About Chef Dalal
+
+Image: portrait of Chef Dalal in her kitchen.
+
+Bio: “Chef Dalal is a passionate cook and teacher who believes food is best when shared. Through Besterm Kitchen, she combines tradition with creativity to teach students how to cook with confidence.”
+
+CTA Button: Meet Dalal
+
+3. Cooking Classes Section
+
+Section Title: Upcoming Cooking Classes
+
+Subtext: “From beginners to seasoned foodies, join a class that fits your flavor.”
+
+Display classes in card-style layout with images, titles, short descriptions, and ‘Book Now’ buttons.
+
+Example Classes:
+
+🍝 Italian Pasta Masterclass – Learn to make fresh tagliatelle and creamy Alfredo from scratch. (Image: freshly made pasta on a wooden board) – CTA: Book Now
+
+🍣 Sushi Rolling Basics – A step-by-step guide to making California rolls and nigiri. (Image: sushi rolls on a bamboo mat) – CTA: Reserve Your Spot
+
+🍲 Middle Eastern Flavors – Traditional hummus, falafel, and shawarma recipes. (Image: hummus bowl with pita bread) – CTA: Join Class
+
+🍰 Dessert Delights – Chocolate lava cake and French macarons made simple. (Image: plated chocolate lava cake with powdered sugar) – CTA: Book a Seat
+
+4. Recipes Library
+
+Section Title: Signature Recipes
+
+Showcase with high-quality food images + recipe names + “View Recipe” buttons.
+
+Example Recipes:
+
+🥗 Mediterranean Quinoa Salad – vibrant bowl of quinoa, feta, olives, and fresh herbs.
+
+🥘 Spiced Chicken Tagine – Moroccan-style slow-cooked chicken with apricots.
+
+🍞 Garlic Butter Naan – fluffy naan brushed with garlic butter.
+
+🍪 Classic Chocolate Chip Cookies – golden brown cookies with melting chocolate chunks.
+
+5. Testimonials
+
+Section Title: What Students Are Saying
+
+Quotes:
+
+“Chef Dalal makes cooking fun and approachable — I can’t wait for the next class!” – Sarah M.
+
+“Her recipes are easy to follow and taste amazing. Best cooking class I’ve taken.” – James K.
+
+6. Newsletter / Call to Action
+
+Headline: “Get Fresh Recipes & Class Updates”
+
+Subtext: Subscribe for new recipes, upcoming classes, and kitchen tips from Chef Dalal.
+
+Email Signup Form + Subscribe Now button.
+
+7. Footer
+
+Logo (Besterm Kitchen).
+
+Navigation: Home | Classes | Recipes | Contact.
+
+Social media icons: Instagram, YouTube, Facebook, TikTok.
+
+Copyright © Besterm Kitchen 2025
