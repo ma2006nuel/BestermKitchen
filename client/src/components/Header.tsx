@@ -35,14 +35,22 @@ export default function Header() {
           </a>
         </nav>
 
-        {/* CTA Button */}
-        <div className="hidden md:block">
+        {/* CTA Buttons */}
+        <div className="hidden md:flex gap-3">
+          <Button 
+            variant="outline"
+            className="hover-elevate"
+            data-testid="button-book-event"
+            onClick={() => console.log('Book an event clicked')}
+          >
+            Book Event
+          </Button>
           <Button 
             className="bg-chart-1 hover:bg-chart-1/90 text-white font-medium"
             data-testid="button-book-class"
             onClick={() => console.log('Book a class clicked')}
           >
-            Book a Class
+            Book Class
           </Button>
         </div>
 
@@ -77,13 +85,23 @@ export default function Header() {
             <a href="#contact" className="text-foreground hover:text-primary transition-colors" data-testid="mobile-link-contact">
               Contact
             </a>
-            <Button 
-              className="bg-chart-1 hover:bg-chart-1/90 text-white font-medium mt-2"
-              data-testid="mobile-button-book-class"
-              onClick={() => console.log('Book a class clicked')}
-            >
-              Book a Class
-            </Button>
+            <div className="flex flex-col gap-2 mt-2">
+              <Button 
+                variant="outline"
+                className="hover-elevate"
+                data-testid="mobile-button-book-event"
+                onClick={() => console.log('Book an event clicked')}
+              >
+                Book Event
+              </Button>
+              <Button 
+                className="bg-chart-1 hover:bg-chart-1/90 text-white font-medium"
+                data-testid="mobile-button-book-class"
+                onClick={() => console.log('Book a class clicked')}
+              >
+                Book Class
+              </Button>
+            </div>
           </nav>
         </div>
       )}

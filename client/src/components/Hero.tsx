@@ -34,6 +34,15 @@ export default function Hero() {
             size="lg" 
             variant="outline" 
             className="border-white text-white hover:bg-white/10 backdrop-blur-sm px-8 py-3 text-lg"
+            data-testid="button-book-event-hero"
+            onClick={() => console.log('Book Event clicked')}
+          >
+            🎉 Book an Event
+          </Button>
+          <Button 
+            size="lg" 
+            variant="outline" 
+            className="border-white text-white hover:bg-white/10 backdrop-blur-sm px-8 py-3 text-lg"
             data-testid="button-explore-recipes-hero"
             onClick={() => console.log('Explore Recipes clicked')}
           >

@@ -61,12 +61,27 @@ export default function CookingClasses() {
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-4xl md:text-5xl font-serif font-bold text-foreground mb-4" data-testid="text-classes-title">
-            Upcoming Cooking Classes
+            Cooking Classes & Events
           </h2>
           <div className="w-24 h-1 bg-primary rounded mx-auto mb-6"></div>
-          <p className="text-lg text-muted-foreground" data-testid="text-classes-subtitle">
-            From beginners to seasoned foodies, join a class that fits your flavor.
+          <p className="text-lg text-muted-foreground mb-6" data-testid="text-classes-subtitle">
+            From beginners to seasoned foodies, join a class that fits your flavor. Or book a special event for your group!
           </p>
+          
+          {/* Event CTA */}
+          <div className="bg-primary/10 rounded-lg p-6 mb-8 border border-primary/20">
+            <h3 className="text-xl font-serif font-semibold text-foreground mb-2">Planning a Special Event?</h3>
+            <p className="text-muted-foreground mb-4">
+              Host your birthday party, corporate team building, or special celebration with Chef Dalal's custom cooking experiences.
+            </p>
+            <Button 
+              className="bg-primary hover:bg-primary/90 text-primary-foreground font-medium"
+              data-testid="button-book-custom-event"
+              onClick={() => console.log('Book Custom Event clicked')}
+            >
+              Book Custom Event
+            </Button>
+          </div>
         </div>
 
         {/* Classes Grid */}

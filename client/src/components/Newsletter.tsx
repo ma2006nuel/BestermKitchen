@@ -25,7 +25,7 @@ export default function Newsletter() {
                 Get Fresh Recipes & Class Updates
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-newsletter-subtitle">
-                Subscribe for new recipes, upcoming classes, and kitchen tips from Chef Dalal.
+                Subscribe for new recipes, upcoming classes, special events, and kitchen tips from Chef Dalal.
               </p>
             </div>
 
@@ -53,7 +53,7 @@ export default function Newsletter() {
                 </Button>
               </div>
               <p className="text-sm text-muted-foreground">
-                Join 2,500+ food lovers getting weekly recipes and cooking tips.
+                Join 2,500+ food lovers getting weekly recipes, event announcements, and cooking tips.
               </p>
             </form>
           </CardContent>
